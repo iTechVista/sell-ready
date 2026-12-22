@@ -62,8 +62,8 @@ const { ok, errors, warnings } = checkFolder('./my-project');
 
 ## Selling your code?
 
-Once it passes, you can list it for free on the [iTechVista Code Marketplace](https://code.itechvista.com/sell), where every package is reviewed before it goes on sale. Our guide on [how to sell your code online](https://code.itechvista.com/guides/how-to-sell-your-code) covers getting a project ready, pricing it and choosing where to sell.
+The iTechVista Code Marketplace, which this tool was written for, is now closed. The tool keeps working on its own.
 
 ## Licence
 
-MIT, by [iTechVista](https://code.itechvista.com).
+MIT, by [iTechVista](https://itechvista.com).
